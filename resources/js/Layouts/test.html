@@ -1,0 +1,789 @@
+Není vybrána žádná položka 
+
+
+Přeskočit na obsah
+Jak používat Gmail se čtečkou obrazovky
+Konverzace
+Využito 36 % z 15 GB
+Smluvní podmínky · Ochrana soukromí · Programové zásady
+Poslední aktivita účtu: před 17 minutami
+Podrobnosti
+zuzana .bartkova@studentagency.cz
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Technical Test — Junior</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background: #f4f7f6; }
+        .container { background: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h2 { color: #2980b9; margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+        h3 { color: #34495e; margin-top: 20px; }
+        .info-box { background: #e8f4fd; border-left: 4px solid #3498db; padding: 15px; margin: 20px 0; border-radius: 0 4px 4px 0; }
+        .info-box ul { margin: 0.5em 0 0 1.25em; padding: 0; }
+        .question { margin-bottom: 25px; padding: 15px; border-left: 3px solid #eee; transition: background 0.2s; }
+        .question:hover { background: #fafafa; border-left-color: #3498db; }
+        .options { margin-top: 10px; }
+        .option { margin-bottom: 8px; display: block; cursor: pointer; }
+        .option input { margin-right: 10px; }
+        pre { background: #2d3436; color: #dfe6e9; padding: 15px; border-radius: 5px; overflow-x: auto; font-size: 0.9em; }
+        code { font-family: "Courier New", Courier, monospace; }
+        .input-text { padding: 8px; border: 1px solid #ccc; border-radius: 4px; width: 150px; }
+        .btn-container { margin-top: 40px; text-align: center; }
+        .btn { background: #2ecc71; color: #fff; border: none; padding: 15px 30px; font-size: 1.1em; border-radius: 5px; cursor: pointer; transition: background 0.2s; }
+        .btn:hover { background: #27ae60; }
+        table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+        th, td { border: 1px solid #eee; padding: 10px; text-align: left; }
+        th { background: #f8f9fa; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Developer Technical Test — Junior</h1>
+
+    <div class="info-box">
+        <p>Vítejte v technickém testu pro vývojáře! Tento test ověřuje vaše znalosti programování, algoritmizace, základů objektově orientovaného programování, jazyků Java a JavaScript/Node.js, databáze MongoDB a práce s Gitem.</p>
+        <p><strong>Časový limit:</strong> 60 minut | <strong>Celkový počet bodů:</strong> 90</p>
+        <p><strong>Pokyny:</strong></p>
+        <ul>
+            <li>U každé otázky je uveden počet bodů a formát odpovědi.</li>
+            <li>Pokud není uvedeno jinak, vyberte <strong>jednu správnou odpověď</strong>.</li>
+            <li>Na vybrané odpovědi se budeme ptát v druhém kole pohovoru.</li>
+        </ul>
+    </div>
+
+    <form id="test-form">
+
+        <div class="info-box" style="margin-bottom: 30px;">
+            <strong>Identifikace kandidáta</strong>
+            <div style="display:flex; gap:15px; margin-top:10px; flex-wrap:wrap;">
+                <div>
+                    <label for="firstName">Jméno</label><br>
+                    <input type="text" id="firstName" name="_firstName" class="input-text" placeholder="Jan" style="width:180px;">
+                </div>
+                <div>
+                    <label for="lastName">Příjmení</label><br>
+                    <input type="text" id="lastName" name="_lastName" class="input-text" placeholder="Novák" style="width:180px;">
+                </div>
+            </div>
+        </div>
+
+        <!-- SEKCE A -->
+        <h2>Sekce A: Algoritmizace a analýza kódu (14 bodů)</h2>
+        <p><em>Doporučený čas: ~12 minut</em></p>
+        <h3>Otázka A1 (7 bodů)</h3>
+        <p>Prostudujte následující funkci a vstupní data:</p>
+        <p></p>
+        <pre><code>function findMax(numbers) {
+    let max = numbers[0];
+    for (let i = 1; i &lt; numbers.length; i++) {
+        if (numbers[i] &gt; max) {
+            max = numbers[i];
+        }
+    }
+    return max;
+}
+
+let data = [3, 7, 2, 9, 4, 1];
+console.log(findMax(data));
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>A1.1 (4 body)</strong> — Jaký bude výstup? Vyberte jednu odpověď:</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="A1.1" value="A"> A) <code>3</code></label>
+                <label class="option"><input type="radio" name="A1.1" value="B"> B) <code>9</code></label>
+                <label class="option"><input type="radio" name="A1.1" value="C"> C) <code>1</code></label>
+                <label class="option"><input type="radio" name="A1.1" value="D"> D) <code>7</code></label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>A1.2 (3 body)</strong> — Co se stane, pokud zavoláme <code>findMax([])</code>?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="A1.2" value="A"> A) Vrátí <code>undefined</code></label>
+                <label class="option"><input type="radio" name="A1.2" value="B"> B) Vyhodí <code>TypeError</code></label>
+                <label class="option"><input type="radio" name="A1.2" value="C"> C) Vrátí <code>0</code></label>
+                <label class="option"><input type="radio" name="A1.2" value="D"> D) Nekonečná smyčka</label>
+            </div>
+        </div>
+        <h3>Otázka A2 (7 bodů)</h3>
+        <p>Prostudujte následující kód:</p>
+        <p></p>
+        <pre><code>let numbers = [1, 2, 3, 4, 5, 6];
+
+let result = numbers
+    .filter(n =&gt; n % 2 === 0)
+    .map(n =&gt; n * 10);
+
+console.log(result);
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>A2.1 (4 body)</strong> — Jaký bude výstup? Vyberte jednu odpověď:</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="A2.1" value="A"> A) <code>[10, 20, 30, 40, 50, 60]</code></label>
+                <label class="option"><input type="radio" name="A2.1" value="B"> B) <code>[20, 40, 60]</code></label>
+                <label class="option"><input type="radio" name="A2.1" value="C"> C) <code>[2, 4, 6]</code></label>
+                <label class="option"><input type="radio" name="A2.1" value="D"> D) <code>[10, 30, 50]</code></label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>A2.2 (3 body)</strong> — Změní se původní pole <code>numbers</code> po provedení tohoto kódu?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="A2.2" value="A"> A) Ano — <code>filter</code> a <code>map</code> mění pole na místě</label>
+                <label class="option"><input type="radio" name="A2.2" value="B"> B) Ne — <code>filter</code> a <code>map</code> vracejí nové pole, původní zůstává <code>[1, 2, 3, 4, 5, 6]</code></label>
+                <label class="option"><input type="radio" name="A2.2" value="C"> C) Ano — ale jen pokud výsledek přiřadíme zpět do <code>numbers</code></label>
+                <label class="option"><input type="radio" name="A2.2" value="D"> D) Záleží na verzi JavaScriptu</label>
+            </div>
+        </div>
+
+        <!-- SEKCE B -->
+        <h2>Sekce B: OOP základy (11 bodů)</h2>
+        <p><em>Doporučený čas: ~8 minut</em></p>
+        <h3>Otázka B1 (5 bodů)</h3>
+        <p>Prostudujte následující Java třídy:</p>
+        <p></p>
+        <pre><code>class Animal {
+    String sound() {
+        return &quot;...&quot;;
+    }
+}
+
+class Dog extends Animal {
+    String sound() {
+        return &quot;Haf!&quot;;
+    }
+}
+
+class Cat extends Animal {
+    String sound() {
+        return &quot;Mňau!&quot;;
+    }
+}
+</code></pre>
+        <p></p>
+        <pre><code>Animal a = new Dog();
+Animal b = new Cat();
+Animal c = new Animal();
+
+System.out.println(a.sound());   // řádek 4
+System.out.println(b.sound());   // řádek 5
+System.out.println(c.sound());   // řádek 6
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>B1.1 (3 body)</strong> — Co se vypíše na řádcích 4, 5 a 6?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="B1.1" value="A"> A) <code>&quot;...&quot;</code> , <code>&quot;...&quot;</code> , <code>&quot;...&quot;</code></label>
+                <label class="option"><input type="radio" name="B1.1" value="B"> B) <code>&quot;Haf!&quot;</code> , <code>&quot;Mňau!&quot;</code> , <code>&quot;...&quot;</code></label>
+                <label class="option"><input type="radio" name="B1.1" value="C"> C) <code>&quot;Haf!&quot;</code> , <code>&quot;Mňau!&quot;</code> , <code>&quot;Haf!&quot;</code></label>
+                <label class="option"><input type="radio" name="B1.1" value="D"> D) Kompilační chyba — proměnné typu <code>Animal</code> nelze přiřadit instanci <code>Dog</code></label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>B1.2 (2 body)</strong> — Jak se nazývá princip OOP, díky kterému řádek 4 vypíše <code>&quot;Haf!&quot;</code> místo <code>&quot;...&quot;</code>?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="B1.2" value="A"> A) Zapouzdření (Encapsulation)</label>
+                <label class="option"><input type="radio" name="B1.2" value="B"> B) Polymorfismus</label>
+                <label class="option"><input type="radio" name="B1.2" value="C"> C) Abstrakce</label>
+                <label class="option"><input type="radio" name="B1.2" value="D"> D) Dědičnost (Inheritance)</label>
+            </div>
+        </div>
+        <h3>Otázka B2 (6 bodů)</h3>
+        <p>Který návrhový vzor nejlépe řeší daný scénář? U každého vyberte <strong>jednu odpověď</strong>:</p>
+        <p></p>
+        <div class="question">
+            <p><strong>B2.1 (2 body)</strong> — &quot;Vaše aplikace načítá konfiguraci (URL databáze, API klíče) při startu. Chcete zajistit, že tato konfigurace se načte jen jednou a všechny části aplikace pracují se stejným objektem — žádné duplicitní instance.&quot;</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="B2.1" value="A"> A) Factory Method</label>
+                <label class="option"><input type="radio" name="B2.1" value="B"> B) Singleton</label>
+                <label class="option"><input type="radio" name="B2.1" value="C"> C) Observer</label>
+                <label class="option"><input type="radio" name="B2.1" value="D"> D) Strategy</label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>B2.2 (2 body)</strong> — &quot;Uživatel může stáhnout report ve formátu PDF, CSV nebo Excel. Zbytek aplikace jen zavolá <code>createReport(type)</code> a neřeší, jak se konkrétní formát vytváří — to je odpovědností samotného reportu.&quot;</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="B2.2" value="A"> A) Singleton</label>
+                <label class="option"><input type="radio" name="B2.2" value="B"> B) Decorator</label>
+                <label class="option"><input type="radio" name="B2.2" value="C"> C) Factory Method</label>
+                <label class="option"><input type="radio" name="B2.2" value="D"> D) Observer</label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>B2.3 (2 body)</strong> — &quot;E-shop podporuje platbu kartou, bankovním převodem a přes PayPal. Za půl roku přibude Google Pay. Chcete přidávat nové platební metody tak, aby se neměnil stávající kód objednávkového procesu.&quot;</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="B2.3" value="A"> A) Observer</label>
+                <label class="option"><input type="radio" name="B2.3" value="B"> B) Decorator</label>
+                <label class="option"><input type="radio" name="B2.3" value="C"> C) Factory Method</label>
+                <label class="option"><input type="radio" name="B2.3" value="D"> D) Strategy</label>
+            </div>
+        </div>
+
+        <!-- SEKCE C -->
+        <h2>Sekce C: Java (15 bodů)</h2>
+        <p><em>Doporučený čas: ~10 minut</em></p>
+        <h3>Otázka C1 (4 body)</h3>
+        <p></p>
+        <pre><code>public class StringTest {
+    public static void main(String[] args) {
+        String a = &quot;hello&quot;;
+        String b = &quot;hello&quot;;
+        System.out.println(a == b);        // řádek 4
+
+        String c = new String(&quot;hello&quot;);
+        String d = new String(&quot;hello&quot;);
+        System.out.println(c == d);        // řádek 8
+
+        System.out.println(c.equals(d));   // řádek 10
+    }
+}
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>C1.1 (1 bod)</strong> — Co vypíše řádek 4?</p>
+            <input type="text" name="C1.1" class="input-text" placeholder="Odpověď">
+        </div>
+        <div class="question">
+            <p><strong>C1.2 (1 bod)</strong> — Co vypíše řádek 8?</p>
+            <input type="text" name="C1.2" class="input-text" placeholder="Odpověď">
+        </div>
+        <div class="question">
+            <p><strong>C1.3 (1 bod)</strong> — Co vypíše řádek 10?</p>
+            <input type="text" name="C1.3" class="input-text" placeholder="Odpověď">
+        </div>
+        <div class="question">
+            <p><strong>C1.4 (1 bod)</strong> — Proč se výstup na řádku 4 a 8 liší? Vyberte jednu odpověď:</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="C1.4" value="A"> A) String literály sdílejí stejný objekt ve String poolu, <code>new String()</code> vždy vytvoří nový objekt</label>
+                <label class="option"><input type="radio" name="C1.4" value="B"> B) <code>==</code> porovnává délku řetězce</label>
+                <label class="option"><input type="radio" name="C1.4" value="C"> C) <code>new String()</code> vytvoří kopii s jiným kódováním</label>
+                <label class="option"><input type="radio" name="C1.4" value="D"> D) Výstupy se neliší — oba řádky vypíší totéž</label>
+            </div>
+        </div>
+        <h3>Otázka C2 (5 bodů)</h3>
+        <p></p>
+        <pre><code>public class ExceptionTest {
+    public static void main(String[] args) {
+        try {
+            System.out.print(&quot;A &quot;);
+            int x = 10 / 0;
+            System.out.print(&quot;B &quot;);
+        } catch (ArithmeticException e) {
+            System.out.print(&quot;C &quot;);
+        } finally {
+            System.out.print(&quot;D &quot;);
+        }
+        System.out.print(&quot;E&quot;);
+    }
+}
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>C2.1 (3 body)</strong> — Jaký bude kompletní výstup na konzoli?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="C2.1" value="A"> A) <code>A B C D E</code></label>
+                <label class="option"><input type="radio" name="C2.1" value="B"> B) <code>A C D E</code></label>
+                <label class="option"><input type="radio" name="C2.1" value="C"> C) <code>A C E</code></label>
+                <label class="option"><input type="radio" name="C2.1" value="D"> D) <code>A D E</code></label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>C2.2 (2 body)</strong> — Provede se blok <code>finally</code>, pokud v bloku <code>catch</code> vyhodíme novou výjimku?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="C2.2" value="A"> A) Ano — <code>finally</code> se provede vždy, bez ohledu na to co se děje v <code>try</code> nebo <code>catch</code></label>
+                <label class="option"><input type="radio" name="C2.2" value="B"> B) Ne — nová výjimka přeskočí <code>finally</code></label>
+                <label class="option"><input type="radio" name="C2.2" value="C"> C) Záleží na typu výjimky</label>
+                <label class="option"><input type="radio" name="C2.2" value="D"> D) Ano, ale jen pokud je výjimka typu <code>RuntimeException</code></label>
+            </div>
+        </div>
+        <h3>Otázka C3 (4 body)</h3>
+        <p></p>
+        <pre><code>import java.util.*;
+
+public class ListTest {
+    public static void main(String[] args) {
+        List&lt;Integer&gt; numbers = new ArrayList&lt;&gt;(Arrays.asList(1, 2, 3, 4, 5));
+
+        for (Integer num : numbers) {
+            if (num % 2 == 0) {
+                numbers.remove(num);
+            }
+        }
+
+        System.out.println(numbers);
+    }
+}
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>C3.1 (2 body)</strong> — Co se stane při spuštění tohoto kódu?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="C3.1" value="A"> A) Vypíše <code>[1, 3, 5]</code></label>
+                <label class="option"><input type="radio" name="C3.1" value="B"> B) Vyhodí <code>ConcurrentModificationException</code></label>
+                <label class="option"><input type="radio" name="C3.1" value="C"> C) Přeskočí některé prvky a vypíše neúplný výsledek</label>
+                <label class="option"><input type="radio" name="C3.1" value="D"> D) Nekonečná smyčka</label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>C3.2 (2 body)</strong> — Jaký je standardní a nejběžnější způsob bezpečného odebrání prvku během iterace přes Iterator?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="C3.2" value="A"> A) <code>Iterator.remove()</code></label>
+                <label class="option"><input type="radio" name="C3.2" value="B"> B) <code>List.remove()</code> uvnitř enhanced for</label>
+                <label class="option"><input type="radio" name="C3.2" value="C"> C) <code>Collections.delete()</code></label>
+                <label class="option"><input type="radio" name="C3.2" value="D"> D) <code>Stream.map()</code></label>
+            </div>
+        </div>
+        <h3>Otázka C4 (2 body)</h3>
+        <p></p>
+        <pre><code>import java.util.*;
+
+public class StreamTest {
+    public static void main(String[] args) {
+        List&lt;Integer&gt; numbers = Arrays.asList(1, 2, 3, 4, 5, 6);
+
+        numbers.stream()
+               .filter(n -&gt; {
+                   System.out.println(&quot;filter: &quot; + n);
+                   return n % 2 == 0;
+               })
+               .map(n -&gt; n * 10);
+
+        System.out.println(&quot;Hotovo&quot;);
+    }
+}
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>C4.1 (2 body)</strong> — Jaký bude výstup tohoto programu?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="C4.1" value="A"> A) Vypíše <code>filter: 1</code> až <code>filter: 6</code>, poté <code>Hotovo</code></label>
+                <label class="option"><input type="radio" name="C4.1" value="B"> B) Vypíše pouze <code>Hotovo</code></label>
+                <label class="option"><input type="radio" name="C4.1" value="C"> C) Vypíše <code>filter: 2</code>, <code>filter: 4</code>, <code>filter: 6</code>, poté <code>Hotovo</code></label>
+                <label class="option"><input type="radio" name="C4.1" value="D"> D) Kompilační chyba — <code>System.out.println</code> nelze použít uvnitř lambdy</label>
+            </div>
+        </div>
+
+        <!-- SEKCE D -->
+        <h2>Sekce D: JavaScript / Node.js (16 bodů)</h2>
+        <p><em>Doporučený čas: ~10 minut</em></p>
+        <h3>Otázka D1 (5 bodů)</h3>
+        <p></p>
+        <pre><code>const user = { name: &quot;Alice&quot;, scores: [10, 20, 30] };
+const copy = { ...user };
+
+copy.name = &quot;Bob&quot;;
+copy.scores.push(40);
+
+console.log(user.name);    // řádek 6
+console.log(copy.name);    // řádek 7
+console.log(user.scores);  // řádek 8
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>D1.1 (2 body)</strong> — Co se vypíše na řádcích 6 a 7?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="D1.1" value="A"> A) <code>&quot;Alice&quot;</code> a <code>&quot;Bob&quot;</code></label>
+                <label class="option"><input type="radio" name="D1.1" value="B"> B) <code>&quot;Bob&quot;</code> a <code>&quot;Bob&quot;</code></label>
+                <label class="option"><input type="radio" name="D1.1" value="C"> C) <code>&quot;Alice&quot;</code> a <code>&quot;Alice&quot;</code></label>
+                <label class="option"><input type="radio" name="D1.1" value="D"> D) <code>TypeError</code></label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>D1.2 (2 body)</strong> — Co se vypíše na řádku 8?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="D1.2" value="A"> A) <code>[10, 20, 30]</code> — <code>copy.scores</code> je nezávislá kopie</label>
+                <label class="option"><input type="radio" name="D1.2" value="B"> B) <code>[10, 20, 30, 40]</code> — spread je mělká kopie, <code>scores</code> sdílí referenci</label>
+                <label class="option"><input type="radio" name="D1.2" value="C"> C) <code>[40]</code></label>
+                <label class="option"><input type="radio" name="D1.2" value="D"> D) <code>undefined</code></label>
+            </div>
+        </div>
+        <h3>Otázka D2 (5 bodů)</h3>
+        <p></p>
+        <div class="question">
+            <p><strong>D2.1 (2 body)</strong> — Co se vypíše na řádcích 3 a 4?</p>
+            <pre><code>const user = { name: &quot;Alice&quot;, age: 25, role: &quot;developer&quot; };
+const { name: firstName, country: origin = &quot;CZ&quot; } = user;
+console.log(firstName);  // řádek 3
+console.log(origin);     // řádek 4
+</code></pre>
+            <div class="options">
+                <label class="option"><input type="radio" name="D2.1" value="A"> A) <code>&quot;Alice&quot;</code> a <code>&quot;CZ&quot;</code></label>
+                <label class="option"><input type="radio" name="D2.1" value="B"> B) <code>undefined</code> a <code>undefined</code></label>
+                <label class="option"><input type="radio" name="D2.1" value="C"> C) <code>&quot;Alice&quot;</code> a <code>undefined</code></label>
+                <label class="option"><input type="radio" name="D2.1" value="D"> D) <code>TypeError</code></label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>D2.2 (2 body)</strong> — Co se vypíše na řádcích 5 a 6?</p>
+            <pre><code>const config = {
+    db: { host: &quot;localhost&quot;, port: 5432 },
+    debug: true
+};
+const { db: { host }, debug } = config;
+console.log(host);   // řádek 5
+console.log(db);     // řádek 6
+</code></pre>
+            <div class="options">
+                <label class="option"><input type="radio" name="D2.2" value="A"> A) <code>&quot;localhost&quot;</code> a <code>{ host: &quot;localhost&quot;, port: 5432 }</code></label>
+                <label class="option"><input type="radio" name="D2.2" value="B"> B) <code>&quot;localhost&quot;</code> a <code>ReferenceError: db is not defined</code></label>
+                <label class="option"><input type="radio" name="D2.2" value="C"> C) <code>undefined</code> a <code>undefined</code></label>
+                <label class="option"><input type="radio" name="D2.2" value="D"> D) <code>TypeError</code></label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>D2.3 (1 bod)</strong> — Co je výsledkem tohoto kódu?</p>
+            <pre><code>const { a, b, ...rest } = { a: 1, b: 2, c: 3, d: 4 };
+console.log(rest);
+</code></pre>
+            <div class="options">
+                <label class="option"><input type="radio" name="D2.3" value="A"> A) <code>{ c: 3, d: 4 }</code></label>
+                <label class="option"><input type="radio" name="D2.3" value="B"> B) <code>{ a: 1, b: 2 }</code></label>
+                <label class="option"><input type="radio" name="D2.3" value="C"> C) <code>[3, 4]</code></label>
+                <label class="option"><input type="radio" name="D2.3" value="D"> D) <code>undefined</code></label>
+            </div>
+        </div>
+        <h3>Otázka D3 (4 body)</h3>
+        <p></p>
+        <pre><code>function getNumber() {
+    return new Promise((resolve) =&gt; {
+        setTimeout(() =&gt; resolve(42), 100);
+    });
+}
+
+getNumber().then((value) =&gt; {
+    console.log(&quot;Hodnota: &quot; + value);
+});
+
+console.log(&quot;Konec&quot;);
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>D3.1 (2 body)</strong> — V jakém pořadí se vypíší řádky?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="D3.1" value="A"> A) <code>&quot;Hodnota: 42&quot;</code>, poté <code>&quot;Konec&quot;</code></label>
+                <label class="option"><input type="radio" name="D3.1" value="B"> B) <code>&quot;Konec&quot;</code>, poté <code>&quot;Hodnota: 42&quot;</code></label>
+                <label class="option"><input type="radio" name="D3.1" value="C"> C) <code>&quot;Konec&quot;</code>, poté <code>&quot;Hodnota: undefined&quot;</code></label>
+                <label class="option"><input type="radio" name="D3.1" value="D"> D) <code>TypeError</code></label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>D3.2 (2 body)</strong> — Které tvrzení nejlépe popisuje vztah mezi synchronním kódem, Promise a callbackem v <code>.then()</code>?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="D3.2" value="A"> A) Callback v <code>.then()</code> se spustí okamžitě při vytvoření Promise</label>
+                <label class="option"><input type="radio" name="D3.2" value="B"> B) Callback v <code>.then()</code> se spustí až po dokončení aktuálního synchronního běhu programu</label>
+                <label class="option"><input type="radio" name="D3.2" value="C"> C) <code>setTimeout()</code> zablokuje hlavní vlákno, dokud Promise neskončí</label>
+                <label class="option"><input type="radio" name="D3.2" value="D"> D) <code>.then()</code> funguje jen tehdy, když funkce vrátí číslo, ne Promise</label>
+            </div>
+        </div>
+        <h3>Otázka D4 (3 body)</h3>
+        <p></p>
+        <pre><code>const obj = {
+    name: &quot;Alice&quot;,
+    greetRegular: function() {
+        return &quot;Hello, &quot; + this.name;             // řádek 4
+    },
+    greetArrow: () =&gt; {
+        return &quot;Hello, &quot; + this.name;             // řádek 7
+    }
+};
+
+console.log(obj.greetRegular());                  // řádek 10
+console.log(obj.greetArrow());                    // řádek 11
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>D4.1 (1 bod)</strong> — Co vypíše řádek 10?</p>
+            <input type="text" name="D4.1" class="input-text" placeholder="Odpověď">
+        </div>
+        <div class="question">
+            <p><strong>D4.2 (1 bod)</strong> — Co vypíše řádek 11?</p>
+            <input type="text" name="D4.2" class="input-text" placeholder="Odpověď">
+        </div>
+        <div class="question">
+            <p><strong>D4.3 (1 bod)</strong> — Které tvrzení o <code>this</code> v arrow function je správné?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="D4.3" value="A"> A) Arrow function nemá vlastní <code>this</code> a přebírá ho z okolního kontextu</label>
+                <label class="option"><input type="radio" name="D4.3" value="B"> B) Arrow function vždy nastaví <code>this</code> na objekt před tečkou</label>
+                <label class="option"><input type="radio" name="D4.3" value="C"> C) Arrow function má vlastní <code>this</code> stejně jako běžná metoda</label>
+                <label class="option"><input type="radio" name="D4.3" value="D"> D) Hodnota <code>this</code> v arrow function závisí jen na názvu objektu</label>
+            </div>
+        </div>
+
+        <!-- SEKCE E -->
+        <h2>Sekce E: MongoDB (13 bodů)</h2>
+        <p><em>Doporučený čas: ~8 minut</em></p>
+        <h3>Otázka E1 (5 bodů)</h3>
+        <p>Rozhodněte, zda je tvrzení <strong>pravdivé (ANO)</strong> nebo <strong>nepravdivé (NE)</strong>:</p>
+        <table>
+            <tr><th>#</th><th></th><th>ANO / NE</th></tr>
+            <tr><td>1</td><td>MongoDB je dokumentová (NoSQL) databáze, která ukládá data ve formátu podobném JSON.</td><td>
+                <label><input type="radio" name="E1.1" value="ANO"> ANO</label>&nbsp;&nbsp;
+                <label><input type="radio" name="E1.1" value="NE"> NE</label>
+            </td></tr>
+            <tr><td>2</td><td>V MongoDB musíte definovat schéma kolekce před vložením prvního dokumentu.</td><td>
+                <label><input type="radio" name="E1.2" value="ANO"> ANO</label>&nbsp;&nbsp;
+                <label><input type="radio" name="E1.2" value="NE"> NE</label>
+            </td></tr>
+            <tr><td>3</td><td>MongoDB automaticky vytváří index na poli <code>_id</code>.</td><td>
+                <label><input type="radio" name="E1.3" value="ANO"> ANO</label>&nbsp;&nbsp;
+                <label><input type="radio" name="E1.3" value="NE"> NE</label>
+            </td></tr>
+            <tr><td>4</td><td>Dokumenty v jedné kolekci musí mít všechny stejnou strukturu (stejná pole).</td><td>
+                <label><input type="radio" name="E1.4" value="ANO"> ANO</label>&nbsp;&nbsp;
+                <label><input type="radio" name="E1.4" value="NE"> NE</label>
+            </td></tr>
+            <tr><td>5</td><td>Pro dotazování v MongoDB se používá jazyk SQL.</td><td>
+                <label><input type="radio" name="E1.5" value="ANO"> ANO</label>&nbsp;&nbsp;
+                <label><input type="radio" name="E1.5" value="NE"> NE</label>
+            </td></tr>
+        </table>
+        <h3>Otázka E2 (4 body)</h3>
+        <p>Jak byste uložili data v MongoDB? U každého scénáře vyberte <strong>jednu odpověď</strong>:</p>
+        <p></p>
+        <div class="question">
+            <p><strong>E2.1 (2 body)</strong> — &quot;Blogový příspěvek a jeho komentáře (průměrně 5–10 komentářů na příspěvek).&quot;</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="E2.1" value="A"> A) Komentáře embedded přímo v dokumentu příspěvku</label>
+                <label class="option"><input type="radio" name="E2.1" value="B"> B) Komentáře v samostatné kolekci s referencí na příspěvek</label>
+                <label class="option"><input type="radio" name="E2.1" value="C"> C) Komentáře ve stejné kolekci jako příspěvky, bez vazby</label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>E2.2 (1 bod)</strong> — &quot;E-shop: produkt a jeho kategorie (produkt může být v několika kategoriích, kategorií existuje cca 50).&quot;</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="E2.2" value="A"> A) Pole ID kategorií (reference) embedded v dokumentu produktu</label>
+                <label class="option"><input type="radio" name="E2.2" value="B"> B) Samostatná vazební kolekce (M:N tabulka)</label>
+                <label class="option"><input type="radio" name="E2.2" value="C"> C) Celé objekty kategorií embedded v každém produktu</label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>E2.3 (1 bod)</strong> — &quot;Systém logování: miliony záznamů denně, záznamy starší 30 dní se mají automaticky mazat.&quot;</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="E2.3" value="A"> A) Jedna kolekce s TTL indexem</label>
+                <label class="option"><input type="radio" name="E2.3" value="B"> B) Kolekce per den s manuálním mazáním starých kolekcí</label>
+                <label class="option"><input type="radio" name="E2.3" value="C"> C) Jedna kolekce bez indexů, pravidelné mazání CRONem</label>
+            </div>
+        </div>
+        <h3>Otázka E3 (4 body)</h3>
+        <p>Máte kolekci <code>users</code> s 1 milionem dokumentů a provádíte následující dotaz:</p>
+        <p></p>
+        <pre><code>db.users.find({ email: &quot;alice@example.com&quot; });
+</code></pre>
+        <p>Dotaz je pomalý a trvá několik sekund.</p>
+        <p></p>
+        <div class="question">
+            <p><strong>E3.1 (2 body)</strong> — Jaký je nejpravděpodobnější důvod pomalosti?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="E3.1" value="A"> A) MongoDB neumí efektivně hledat podle textových polí</label>
+                <label class="option"><input type="radio" name="E3.1" value="B"> B) Na poli <code>email</code> neexistuje index — MongoDB musí projít všechny dokumenty (collection scan)</label>
+                <label class="option"><input type="radio" name="E3.1" value="C"> C) Kolekce má příliš mnoho dokumentů — je třeba ji rozdělit do více kolekcí</label>
+                <label class="option"><input type="radio" name="E3.1" value="D"> D) Dotaz je špatně zapsaný — chybí operátor <code>$eq</code></label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>E3.2 (2 body)</strong> — Jakým příkazem vytvoříte index na poli <code>email</code>?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="E3.2" value="A"> A) <code>db.users.createIndex({ email: 1 })</code></label>
+                <label class="option"><input type="radio" name="E3.2" value="B"> B) <code>db.users.addIndex(&quot;email&quot;)</code></label>
+                <label class="option"><input type="radio" name="E3.2" value="C"> C) <code>db.users.index({ email: true })</code></label>
+                <label class="option"><input type="radio" name="E3.2" value="D"> D) <code>CREATE INDEX ON users(email)</code></label>
+            </div>
+        </div>
+
+        <!-- SEKCE F -->
+        <h2>Sekce F: HTTP a Git (5 bodů)</h2>
+        <p><em>Doporučený čas: ~4 minuty</em></p>
+        <h3>Otázka F1 (3 body)</h3>
+        <p></p>
+        <div class="question">
+            <p><strong>F1.1 (2 body)</strong> — Které přiřazení HTTP metod k operacím je <strong>správné</strong>?</p>
+                <table>
+                    <tr><th>Operace</th><th>HTTP metoda</th></tr>
+                    <tr><td>Získání seznamu uživatelů</td><td>?</td></tr>
+                    <tr><td>Vytvoření nového uživatele</td><td>?</td></tr>
+                    <tr><td>Smazání uživatele</td><td>?</td></tr>
+                </table>
+
+            <div class="options">
+                <label class="option"><input type="radio" name="F1.1" value="A"> A) GET, POST, DELETE</label>
+                <label class="option"><input type="radio" name="F1.1" value="B"> B) POST, GET, DELETE</label>
+                <label class="option"><input type="radio" name="F1.1" value="C"> C) GET, PUT, DELETE</label>
+                <label class="option"><input type="radio" name="F1.1" value="D"> D) FETCH, CREATE, REMOVE</label>
+            </div>
+        </div>
+        <div class="question">
+            <p><strong>F1.2 (1 bod)</strong> — Co znamená HTTP stavový kód <code>404</code>?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="F1.2" value="A"> A) Požadavek byl úspěšný</label>
+                <label class="option"><input type="radio" name="F1.2" value="B"> B) Požadovaný zdroj nebyl nalezen</label>
+                <label class="option"><input type="radio" name="F1.2" value="C"> C) Interní chyba serveru</label>
+                <label class="option"><input type="radio" name="F1.2" value="D"> D) Neautorizovaný přístup</label>
+            </div>
+        </div>
+        <h3>Otázka F2 (2 body)</h3>
+        <p></p>
+        <div class="question">
+            <p><strong>F2 (2 body)</strong> — Jaký je správný postup pro uložení a odeslání změn v Gitu?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="F2" value="A"> A) <code>git commit</code> → <code>git add</code> → <code>git push</code></label>
+                <label class="option"><input type="radio" name="F2" value="B"> B) <code>git add</code> → <code>git commit</code> → <code>git push</code></label>
+                <label class="option"><input type="radio" name="F2" value="C"> C) <code>git push</code> → <code>git add</code> → <code>git commit</code></label>
+                <label class="option"><input type="radio" name="F2" value="D"> D) <code>git add</code> → <code>git push</code> → <code>git commit</code></label>
+            </div>
+        </div>
+
+        <!-- SEKCE G -->
+        <h2>Sekce G: HTML, CSS &amp; React (6 bodů)</h2>
+        <p><em>Doporučený čas: ~6 minut</em></p>
+        <h3>Otázka G1 (3 body)</h3>
+        <p>Máte následující CSS a HTML:</p>
+        <p></p>
+        <pre><code>body   { color: blue; }
+p      { color: red; }
+.note  { color: green; }
+#warn  { color: orange; }
+</code></pre>
+        <p></p>
+        <pre><code>&lt;p id=&quot;warn&quot; class=&quot;note&quot;&gt;Text&lt;/p&gt;
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>G1 (3 body)</strong> — Jakou barvu bude mít text odstavce?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="G1" value="A"> A) <code>red</code> — pravidlo <code>p</code> je nejblíže elementu</label>
+                <label class="option"><input type="radio" name="G1" value="B"> B) <code>green</code> — class selektor je silnější než element selektor</label>
+                <label class="option"><input type="radio" name="G1" value="C"> C) <code>orange</code> — ID selektor má nejvyšší specificitu</label>
+                <label class="option"><input type="radio" name="G1" value="D"> D) <code>blue</code> — barva se dědí z <code>body</code></label>
+            </div>
+        </div>
+        <h3>Otázka G2 (3 body)</h3>
+        <p></p>
+        <pre><code>function Welcome({ name, age }) {
+    const [clicks, setClicks] = React.useState(0);
+    return (
+        &lt;div&gt;
+            &lt;p&gt;{name} ({age})&lt;/p&gt;
+            &lt;button onClick={() =&gt; setClicks(clicks + 1)}&gt;
+                Kliknuto: {clicks}
+            &lt;/button&gt;
+        &lt;/div&gt;
+    );
+}
+</code></pre>
+        <p></p>
+        <div class="question">
+            <p><strong>G2 (3 body)</strong> — Které tvrzení je správné?</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="G2" value="A"> A) <code>name</code> a <code>age</code> jsou state — komponenta si je spravuje interně a může je měnit</label>
+                <label class="option"><input type="radio" name="G2" value="B"> B) <code>clicks</code> je prop — předává ho rodičovská komponenta</label>
+                <label class="option"><input type="radio" name="G2" value="C"> C) <code>name</code> a <code>age</code> jsou props — předává je rodič; <code>clicks</code> je state — spravuje ho komponenta sama</label>
+                <label class="option"><input type="radio" name="G2" value="D"> D) Všechny tři (<code>name</code>, <code>age</code>, <code>clicks</code>) jsou state</label>
+            </div>
+        </div>
+
+        <!-- SEKCE H -->
+        <h2>Sekce H: Logika a programovací cvičení (10 bodů)</h2>
+        <p><em>Doporučený čas: ~8 minut</em></p>
+        <h3>Otázka H1 (4 body)</h3>
+        <p>Cena produktu se v lednu zvýšila o 25 %. O kolik procent se musí nová cena <strong>snížit</strong>, aby se vrátila na původní hodnotu?</p>
+        <div class="question">
+            <p><strong>H1 (4 body)</strong></p>
+            <div class="options">
+                <label class="option"><input type="radio" name="H1" value="A"> A) 25 %</label>
+                <label class="option"><input type="radio" name="H1" value="B"> B) 20 %</label>
+                <label class="option"><input type="radio" name="H1" value="C"> C) 22,5 %</label>
+                <label class="option"><input type="radio" name="H1" value="D"> D) 12,5 %</label>
+                <label class="option"><input type="radio" name="H1" value="E"> E) 15 %</label>
+            </div>
+        </div>
+        <h3>Otázka H2 (6 bodů)</h3>
+        <p>Projděte volání rekurzivní funkce ručně a určete výsledek:</p>
+        <p></p>
+        <pre><code>static int f(int n) {
+    if (n &lt;= 1) return n;
+    return f(n - 1) + f(n - 2);
+}
+
+System.out.println(f(7));
+</code></pre>
+        <p>Co vypíše program?</p>
+        <div class="question">
+            <p><strong>H2 (6 bodů)</strong></p>
+            <div class="options">
+                <label class="option"><input type="radio" name="H2" value="A"> A) 8</label>
+                <label class="option"><input type="radio" name="H2" value="B"> B) 21</label>
+                <label class="option"><input type="radio" name="H2" value="C"> C) 13</label>
+                <label class="option"><input type="radio" name="H2" value="D"> D) 34</label>
+                <label class="option"><input type="radio" name="H2" value="E"> E) 5</label>
+            </div>
+        </div>
+
+        <p><em>Konec testu. Děkujeme za váš čas!</em></p>
+
+        <div class="btn-container">
+            <button type="button" class="btn" onclick="saveAnswers()">Uložit odpovědi (Stáhnout JSON)</button>
+        </div>
+    </form>
+</div>
+
+<script>
+    function toSafeFilename(first, last) {
+        const clean = s => s.trim()
+            .normalize('NFD').replace(/[\u0300-\u036F]/g, '')
+            .toLowerCase().replace(/[^a-z0-9]+/g, '');
+        return clean(last) + '_' + clean(first) + '.json';
+    }
+
+    function saveAnswers() {
+        const firstName = document.getElementById('firstName').value.trim();
+        const lastName  = document.getElementById('lastName').value.trim();
+
+        if (!firstName || !lastName) {
+            alert('Prosím vyplňte jméno a příjmení před uložením odpovědí.');
+            return;
+        }
+
+        const formData = new FormData(document.getElementById('test-form'));
+        const answers = {};
+
+        const today = new Date();
+        const submittedAt = today.getFullYear() + '-'
+            + String(today.getMonth() + 1).padStart(2, '0') + '-'
+            + String(today.getDate()).padStart(2, '0');
+
+        answers['_candidateName'] = firstName + ' ' + lastName;
+        answers['_submittedAt']   = submittedAt;
+
+        for (let [key, value] of formData.entries()) {
+            if (key === '_firstName' || key === '_lastName') continue;
+            answers[key] = value;
+        }
+
+        const inputs = document.getElementById('test-form').querySelectorAll('input[type="radio"], input[type="text"]');
+        inputs.forEach(input => {
+            if (input.name && !input.name.startsWith('_') && !answers[input.name]) {
+                answers[input.name] = "";
+            }
+        });
+
+        const json = JSON.stringify(answers, null, 2);
+        const blob = new Blob([json], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = toSafeFilename(firstName, lastName);
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+    }
+</script>
+
+</body>
+</html>
+test.html
+Zobrazování položky test.html.

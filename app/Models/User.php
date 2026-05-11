@@ -17,7 +17,15 @@ class User extends Authenticatable
 {
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable;
-
+           protected $fillable = [
+        'name',
+        'email',
+        'password',
+        'last_login_at',
+        'is_active',
+        'favorite_quote',
+        'quote_fetched_at',
+    ];
     /**
      * Get the attributes that should be cast.
      *
@@ -40,3 +48,4 @@ class User extends Authenticatable
         return $this->hasMany(Goal::class);
     }
 }
+
